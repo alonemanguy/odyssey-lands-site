@@ -113,6 +113,8 @@
     .details { margin-top: 50px; display: flex; justify-content: center; gap: 35px; flex-wrap: wrap; color: var(--muted); font-size: .78rem; letter-spacing: .07em; text-transform: uppercase; }
     footer { padding: 27px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .75rem; }
     .footer-row { display: flex; justify-content: space-between; gap: 20px; }
+    .footer-row a { color: var(--sea-soft); border-bottom: 1px solid rgba(165,216,207,.4); }
+    .footer-row a:hover { color: var(--foam); border-color: var(--foam); }
     .small-brass { color: var(--brass-soft); }
     .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
     .reveal.visible { opacity: 1; transform: translateY(0); }
@@ -190,6 +192,10 @@
     .project-status-head p { max-width: 390px; margin: 0; color: var(--muted); font-size: .88rem; }
     .project-status-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
     .project-status-card { min-height: 155px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    @media (min-width: 801px) {
+      /* Seven cards: let the last one fill the short second row. */
+      .project-status-card:last-child { grid-column: span 2; }
+    }
     .project-status-card strong { display: block; margin-top: 17px; color: var(--foam); font-family: var(--serif); font-size: 1.35rem; font-weight: 400; }
     .project-status-card p { margin: 7px 0 0; color: var(--muted); font-size: .8rem; }
     .project-state { color: var(--brass-soft); font-size: .65rem; letter-spacing: .13em; text-transform: uppercase; }
@@ -424,6 +430,7 @@
           <article class="project-status-card"><span class="project-state">Built · five shores standing</span><strong>Harbour &amp; Tidewalker</strong><p>Lighthouse beacon, waystation house, tavern, rivermill, and the exchange are standing and verified in the world.</p></article>
           <article class="project-status-card"><span class="project-state">Live · the map writes itself</span><strong>The Expedition Ledger</strong><p>Every landmark a player charts is written into a server-wide record with their name against it. The relics can be found and carried home, the tide turns and the bell can only be rung at low water, and seventeen places say something when you stand on them.</p></article>
           <article class="project-status-card"><span class="project-state">Live · first night</span><strong>What a new arrival gets</strong><p>Landed on the harbour path with a compass, a boat, bread, four lanterns and a book. A plot of their own with <code>/claim</code>, the Exchange at <code>/market</code>, and ranks that move as they chart the coast.</p></article>
+          <article class="project-status-card"><span class="project-state">Live · in Discord</span><strong>Tidewarden, the companion</strong><p>Daily coins, three rotating quests, fishing, pets, titles and friendly duels — all tracked on your Discord profile, with a leaderboard the whole crew can see.</p></article>
         </div>
       </div>
     </section>
@@ -496,10 +503,11 @@
             <button class="event-filter" type="button" data-filter="community">Community</button>
           </div>
           <div class="event-list">
-            <article class="event" data-kind="expedition"><time>Saturday<br>Expedition</time><div><h3>Follow the tide.</h3><p>Join the crew for a relaxed exploration, build tour, or discovery beyond the usual routes.</p></div></article>
-            <article class="event" data-kind="build"><time>Community<br>Builds</time><div><h3>Make the map richer.</h3><p>Collaborative projects, useful landmarks, and small details that make the world feel lived in.</p></div></article>
+            <article class="event" data-kind="expedition"><time>Saturday<br>8:00 PM</time><div><h3>Follow the tide.</h3><p>Join the crew for a relaxed exploration, build tour, or discovery beyond the usual routes. Session starts at <strong>8:00 PM UTC+3</strong>.</p></div></article>
+            <article class="event" data-kind="build"><time>Sunday<br>8:00 PM</time><div><h3>Build night.</h3><p>Bring what you are working on, or lend a hand to a shared landmark. Build night starts at <strong>8:00 PM UTC+3</strong>.</p></div></article>
             <article class="event" data-kind="community"><time>Coming<br>Soon</time><div><h3>Your event could be here.</h3><p>Have an idea for a challenge, story, or gathering? Bring it aboard.</p></div></article>
           </div>
+          <p class="note" style="margin-top:14px">Both standing evenings begin at 8:00 PM UTC+3. Check the Discord event for your local time.</p>
         </div>
       </div>
     </section>
@@ -730,7 +738,7 @@
   </script>
 
   <footer>
-    <div class="shell footer-row"><span>© 2026 Odyssey Lands</span><span class="small-brass">Sail beyond the horizon.</span><span>Built by the crew.</span></div>
+    <div class="shell footer-row"><span>© 2026 Odyssey Lands</span><span class="small-brass">Sail beyond the horizon.</span><span>Built by the crew · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></span></div>
   </footer>
 </body>
 </html>
