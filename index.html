@@ -597,6 +597,7 @@
         <h2>Ready to cast off?</h2>
         <p>Come meet the crew, see what is being built, and find a corner of the world that feels like yours.</p>
         <a class="button-primary" href="https://discord.gg/fvbDtwzPWP">Enter the Discord harbour</a>
+        <p class="note">The world sleeps when empty. Java players can join through <strong>Dawn</strong> (Aternos' free launcher) and it starts itself; Bedrock players can ask in Discord for someone with Start access.</p>
         <div class="details"><span>Java: odysseyland.aternos.me:56870</span><span>Bedrock: same address, port 19132</span><span>Build • Explore • Belong</span></div>
       </div>
     </section>
@@ -711,7 +712,7 @@
         setState('online', 'Server online', 'The harbour is open.', 'The world is ready for the next voyage.');
         statusPlayers.textContent = awake.data.players && awake.data.players.max ? awake.data.players.online + ' / ' + awake.data.players.max : '—';
       } else if (seen.some((answer) => answer.verdict === 'sleeping')) {
-        setState('offline', 'Server resting', 'The harbour is asleep.', 'Aternos stops an empty world. Ask in Discord and someone can bring it up, or join - the next arrival usually wakes it.');
+        setState('offline', 'Server resting', 'The harbour is asleep.', 'Aternos stops an empty world. Java players: join through Dawn (Aternos free launcher) and it starts itself. Bedrock: ask in Discord for someone with Start access.');
       } else {
         setState('unknown', 'Status unverified', 'The tide is unclear.', 'The status services could not be reached. Try again in a moment, or ask in Discord for the live word.');
       }
