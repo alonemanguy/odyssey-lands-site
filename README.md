@@ -6,7 +6,7 @@ A Minecraft community built around exploration, thoughtful builds, and stories t
 
 - **Website:** https://alonemanguy.github.io/odyssey-lands-site/
 - **Discord:** https://discord.gg/fvbDtwzPWP
-- **Minecraft address:** `odysseyland.aternos.me:46767`
+- **Minecraft address:** `odysseyland.aternos.me:56870`
 
 ## What Odyssey Lands is about
 
